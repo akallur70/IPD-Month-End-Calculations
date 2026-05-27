@@ -1,0 +1,10 @@
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Windows
+Thumbs.db
+Desktop.ini
